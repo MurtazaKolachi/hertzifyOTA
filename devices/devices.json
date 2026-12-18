@@ -34,7 +34,7 @@
       "telegram": "https://t.me/murtazasapollocommunity",
       "supported_versions": [
         {
-          "version_code": "1.8",
+          "version_code": "2.0",
           "inactive": false
         }
       ]
